@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sensor de Temperatura</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>🌡️ Sensor de Temperatura</h1>
+
+        <!-- TEMPERATURA ATUAL -->
+        <div class="card">
+            <h2>Temperatura Atual</h2>
+            <p id="tempAtual">-- °C</p>
+        </div>
+
+        <!-- INSERIR MANUAL -->
+        <div class="card">
+            <h2>Inserir Temperatura</h2>
+            <input type="number" id="tempManual" placeholder="Ex: 28.5">
+            <button id="btnEnviar">Enviar</button>
+        </div>
+
+        <!-- GRÁFICO -->
+        <div class="card">
+            <h2>Histórico</h2>
+            <canvas id="graficoTemp"></canvas>
+            <ul id="lista"></ul>
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="sensor.js"></script>
+    <script type="module" src="main.js"></script>
+
+</body>
+
+</html>

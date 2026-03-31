@@ -1,0 +1,140 @@
+/* RESET */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* FUNDO */
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  padding: 30px;
+}
+
+/* CONTAINER */
+.container {
+  width: 100%;
+  max-width: 900px;
+}
+
+/* TÍTULO */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 32px;
+}
+
+/* CARDS */
+.card {
+  background: rgba(30, 41, 59, 0.8);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* TEMPERATURA ATUAL */
+#tempAtual {
+  font-size: 55px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* INPUT */
+input {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  width: 160px;
+  outline: none;
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+/* BOTÃO */
+button {
+  padding: 12px 15px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* BOTÕES DA LISTA */
+li button {
+  margin-left: 8px;
+  padding: 6px 10px;
+  font-size: 14px;
+}
+
+/* LISTA */
+ul {
+  list-style: none;
+  margin-top: 15px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+/* ITEM */
+li {
+  background: #334155;
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* SCROLLBONITO */
+ul::-webkit-scrollbar {
+  width: 6px;
+}
+
+ul::-webkit-scrollbar-thumb {
+  background: #22c55e;
+  border-radius: 10px;
+}
+
+/* GRÁFICO */
+canvas {
+  margin-top: 15px;
+  background: white;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 600px) {
+  #tempAtual {
+    font-size: 40px;
+  }
+
+  input {
+    width: 120px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+}

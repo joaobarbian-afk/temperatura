@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRUD Firebase</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <h1>Cadastro de Pessoas</h1>
+
+  <div class="form">
+
+    <input type="text" id="nome" placeholder="Nome" />
+    <input type="number" id="idade" placeholder="Idade" />
+
+    <select id="genero"> 
+      <option value="">Selecione o gênero</option>
+      <option value="Masculino">Masculino</option>
+      <option value="Feminino">Feminino</option>
+      <option value="Outro">Outro</option>
+    </select>
+    <button id="btnSalvar">Salvar</button>
+  </div>
+
+  <div class="filtro">
+    <input type="text" id="busca" placeholder="Buscar por nome" />
+  </div>
+
+  <ul id="lista">
+  </ul>
+
+  <!-- Módulo principal -->
+  <script type="module" src="./main.js"></script>
+</body>
+
+</html>
